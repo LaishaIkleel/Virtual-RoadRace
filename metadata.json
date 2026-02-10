@@ -1,0 +1,8 @@
+{
+  "name": "Virtual RoadRace",
+  "description": "A high-intensity virtual running game where players race across various levels, track their performance, and compete on global leaderboards.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
